@@ -38,8 +38,15 @@ You can also see your group info in details by clicking the button with a eye ic
 
 ### 2. address application to join a group
 Click to the `Check` or `Close` icon to pass or reject application 
+![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/abde8ba4-f1ed-412b-92d6-c5a0f90b6df1)
 
-## C. View Expenditure
+## C. Fund Management
+![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/34c180cc-7fff-4a02-994d-c8fd8dc9f575)
+### 1. address application to utilize fund
+![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/e83ba726-a74c-4011-9549-575921523397)
+### 2. address application to create fund
+
+## D. View Expenditure
 ![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/9813177c-d46f-442e-9c75-15a16b80d9bd)
 ### 1. Create new application
 ![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/4d39c836-83d5-486c-804b-b8fe5af4ff1d)
