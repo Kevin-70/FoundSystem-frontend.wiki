@@ -33,6 +33,9 @@ Click to modify
 
 ## C. Fund management
 ![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/416e7fb6-3fd2-471b-8dc4-cb1853a683ce)
+### 1. address application to utilize fund
+![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/e83ba726-a74c-4011-9549-575921523397)
+### 2. address application to create fund
 
 ## D. View Expenditure
 ![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/9813177c-d46f-442e-9c75-15a16b80d9bd)
