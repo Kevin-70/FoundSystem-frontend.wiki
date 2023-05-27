@@ -54,6 +54,8 @@ Choose group, write comment and click `Apply` to send a application
 ### 3. Create new expenditure
 ![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/fb0a9531-edb8-47a5-8271-02868eea9e69)
 ![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/bc8cec25-533c-424e-91a1-6b04b2502807)
+
 You can also choose to upload a `.xlxs` file, which may ease your burden
+
 ![image](https://github.com/Kevin-70/FoundSystem-frontend/assets/75780183/4d782547-4172-4c84-8fd4-74803d21c9ec)
 
