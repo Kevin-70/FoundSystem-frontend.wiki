@@ -1,4 +1,5 @@
 # Welcome to the Fund System front-end wiki!
+![welcome](https://github.com/Kevin-70/FoundSystem-frontend/blob/main/wiki/home.png)
 
 ## You could read the corresponding instructions according to your identity:
 
